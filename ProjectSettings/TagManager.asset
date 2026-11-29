@@ -15,6 +15,7 @@ TagManager:
   - RoadblockMinus
   - MovePlus
   - MoveMinus
+  - Roller
   layers:
   - Default
   - TransparentFX
